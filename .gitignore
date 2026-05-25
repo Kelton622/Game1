@@ -1,0 +1,18 @@
+# Unreal build artifacts
+unreal-mcp/MCPGameProject/Binaries/
+unreal-mcp/MCPGameProject/Intermediate/
+unreal-mcp/MCPGameProject/Plugins/UnrealMCP/Binaries/
+unreal-mcp/MCPGameProject/Plugins/UnrealMCP/Intermediate/
+unreal-mcp/MCPGameProject/Saved/Autosaves/
+unreal-mcp/MCPGameProject/Saved/Logs/
+unreal-mcp/MCPGameProject/Saved/ShaderDebugInfo/
+unreal-mcp/MCPGameProject/Saved/Crashes/
+unreal-mcp/MCPGameProject/Saved/webcache*/
+unreal-mcp/MCPGameProject/DerivedDataCache/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# uv / Python env
+unreal-mcp/Python/.venv/

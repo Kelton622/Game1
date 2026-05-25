@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "unrealMCP": {
+      "command": "C:\\Users\\lepak\\.local\\bin\\uv.exe",
+      "args": [
+        "--directory",
+        "C:\\Users\\lepak\\Downloads\\claude-unreal-mcp\\unreal-mcp\\Python",
+        "run",
+        "unreal_mcp_server.py"
+      ]
+    }
+  }
+}
